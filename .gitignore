@@ -1,0 +1,15 @@
+﻿################################################################################
+# この .gitignore ファイルは Microsoft(R) Visual Studio によって自動的に作成されました。
+################################################################################
+
+/.vs/Project
+/.vs
+/opencv/build
+/opencv/sources
+/opencv/LICENSE.txt
+/opencv/LICENSE_FFMPEG.txt
+/opencv/README.md.txt
+/Project/x64
+/x64
+/opencv_world4120.dll
+/opencv_world4120d.dll
